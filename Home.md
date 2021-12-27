@@ -19,7 +19,7 @@ compiler = Compiler.Compiler(projectPath,compilePath)
 compiler.main()
 ```
 
-The project must have the following folder structure:
+## Folder Structure
 
 ```
 ├─project.json
