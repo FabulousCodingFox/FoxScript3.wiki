@@ -1,0 +1,17 @@
+```json
+{
+    "NAME":"Example",
+    "MC-VERSION":"1.16.5",
+    "FS3-VERSION":"0.0.2",
+
+    "AUTHOR":"FabulousFox",
+    "Description":"Example Project",
+
+    "schedules":[
+        {
+            "timing":"load",
+            "path":"main/load"
+        }
+    ]
+}
+```
