@@ -28,3 +28,12 @@ The compiler.json has the section "KEYWORDS". This section stores all the keywor
      }
 }
 ```
+
+| json | description |
+| --- | --- |
+| id | The id, no influence on the config |
+| aliases | The keywords that lead to this |
+| openEnding | Whether the command accepts infinite arguments after the defined ones. usefull for commands like /say |
+| syntax | --- |
+| compile | This contains the statements that lead to a certain compiled phrase. The key is a check, seperated by ";"(and) and can check if certain arguments(1,2,...) are a certain String or not there. In the value, certain keys like willl be replaced with the following: 
+- test
