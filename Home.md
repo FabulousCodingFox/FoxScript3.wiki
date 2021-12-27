@@ -7,15 +7,6 @@ Welcome to the FoxScript3 wiki!
 - [Adding custom Keywords/Commands](https://github.com/FabulousCodingFox/FoxScript3/wiki/Adding-new-Keywords-in-compiler.json)
 - [How-To setup a project.json](https://github.com/FabulousCodingFox/FoxScript3/wiki/project.json)
 
-# FoxScript3
-FoxScript3 is the third iteraton of the MC Datapack toolkit. The new and improved version features a lot of helpfull shortcuts for .mcfunction files!
-
-## Create your OWN COMMANDS
-using the simple JSON structure, you can create your own command in just minutes!
-
-## Better Loops and If Statements
-using the simple In-File Function declarations you can easily write lopps in the same file without having 10.000+ extra files!
-
 # Quickstart
 
 ```python
