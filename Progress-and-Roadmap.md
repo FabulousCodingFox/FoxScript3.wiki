@@ -1,5 +1,5 @@
 | Done | Feature | Status |
 | --- | --- | --- |
-| :x: | Loops | Not implemented |
-| :x: | InFile functions | Not implemented |
-| ✔️   | Simple Keywords | 90% |
+| ✔️ | Loops | 100% |
+| ✔️ | InFile functions | 100% |
+| ✔️   | Simple Keywords | 100% |
