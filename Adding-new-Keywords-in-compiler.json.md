@@ -36,4 +36,3 @@ The compiler.json has the section "KEYWORDS". This section stores all the keywor
 | openEnding | Whether the command accepts infinite arguments after the defined ones. usefull for commands like /say |
 | syntax | --- |
 | compile | This contains the statements that lead to a certain compiled phrase. The key is a check, seperated by ";"(and) and can check if certain arguments(1,2,...) are a certain String or not there. In the value, certain keys like willl be replaced with the following: %[1]-->Argument 1, %[2]-->Argument 2, ..., %[overflow]-->The text that is not an argument, only accessible when openEnding=True
-- test
