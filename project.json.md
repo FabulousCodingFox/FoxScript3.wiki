@@ -1,16 +1,31 @@
 ```json
 {
-    "NAME":"Example",
-    "MC-VERSION":"1.16.5",
-    "FS3-VERSION":"3.0.2",
+    "INFO":{
+        "name":"Example",
+        "description":"An Example-Project",
+        "authors":["FabulousFox"],
+        "id":"ex"
+    },
 
-    "AUTHOR":"FabulousFox",
-    "Description":"Example Project",
+    "TARGET":{
+        "version":{
+            "mc":"1.18.1",
+            "fs":"3.2.0-2"
+        },
+        "path":{
+            "datapack":"(BASEDIR)/target-dp",
+            "texturepack":"(BASEDIR)/target-rp"
+        }
+    },
 
-    "schedules":[
+    "SCHEDULES":[
         {
             "timing":"load",
-            "path":"main/load"
+            "path":"main:load"
+        },
+        {
+            "timing":"tick",
+            "path":"main:tick"
         }
     ]
 }
