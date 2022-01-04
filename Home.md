@@ -7,31 +7,21 @@ Welcome to the FoxScript3 wiki!
 - [Adding custom Keywords/Commands](https://github.com/FabulousCodingFox/FoxScript3/wiki/Adding-new-Keywords-in-compiler.json)
 - [How-To setup a project.json](https://github.com/FabulousCodingFox/FoxScript3/wiki/project.json)
 
-## Quickstart
+# Quickstart
 
-```python
-import Compiler
+If you have Python installed on your Machine, you can simply execute the Compiler.py and it will open a Filechooser so you can select your project folder
 
-projectPath = "C:/Users/name/Desktop/FoxScriptV3/project-example"
-compilePath = "C:/Users/name/Desktop/FoxScriptV3/compiled"
-
-compiler = Compiler.Compiler(projectPath,compilePath)
-compiler.main()
-```
-
-## Folder Structure
+The project must have the following folder structure:
 
 ```
-├─project.json
+├─project.json (More info on the wiki tab)
 │
 ├─namespace
-│ ├─#tags
-│ │  └─blocks
-│ │    └─myblocks.json
-│ ├─somefile.fs3
-│ ├─anotherfile.mcfunction
-│ └───afolder
-│     └─yetanotherfile.foxscript
+│ └─functions
+│    ├─somefile.fs3
+│    ├─anotherfile.mcfunction
+│    └───afolder
+│        └─yetanotherfile.foxscript
 ```
 
 All files that can be read by Foxscript end with ".fs3", ".mcfunction" or ".foxscript"
